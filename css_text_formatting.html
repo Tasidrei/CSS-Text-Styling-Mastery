@@ -57,12 +57,34 @@ a {
 
 .square {
   border: 1px solid gray;
-  padding: 8px;
+  padding: 15px;
   width: 200px; /* ✅ makes it square */
-  height: 200px; /* ✅ makes it square */
-  margin-top: 10px; /* adds spacing from previous content */
-  text-align: center; /* centers the text horizontally */
-  display: flex; /* enables flexbox layout */
+  height: auto; /* ✅ makes it square */
+  margin-left: 0;
+  margin-bottom: 20px;
+}
+
+.square p {
+  text-align: justify;
+  text-indent: 20px;
+  letter-spacing: 1px;
+  margin: 0; /* Prevents extra spacing inside box */
+}
+
+.square span {
+  font-weight: bold;
+}
+
+.highlight-section {
+  text-align: left;
+  color: dimgray;
+  margin: 0 auto;
+}
+
+.highlight {
+ background-color: yellow;
+ color: red;
+ 
 }
 </style>
 </head>
@@ -74,16 +96,20 @@ a {
   <h1>text formatting</h1>
   <p>This text is styled with some of the text formatting properties. The heading uses the text-align, text-transform, and color properties.
   The paragraph is indented, aligned, and the space between characters is specified. The underline is removed from this colored
-  <a target="_blank" href="tryit.asp?filename=trycss_text">"Try it Yourself"</a> link.</p>
+  <a target="_blank" href="tryit.asp?filename=trycss_text">"Try it Yourself"</a> link.</p></div>
 </div>
 <div>
   <div class="div2">
   <h1>Heading 1</h1>
   <h2>Heading 2</h2>
-  <p>This is a paragraph with a different style.</p>
+  <p>This is a paragraph with a different style.</p></div>
 </div>
 <div class="square">
   <p>This is a box with justified text. 
-    The first line of the paragraph is indented, and there is extra space between the characters.Anyway, this is a learning curve for me, so testing is on the go and must be conducted for every code.<span>Important!</span> </p>
-</body>
+    The first line of the paragraph is indented, and there is extra space between the characters.Anyway, this is a learning curve for me, so testing is on the go and must be conducted for every code.<span>Important!</span> </p></div>
+<div>
+  <div class="highlight-section">
+  <p class=>You can also combine <span class="highlight">text color with background color</span> for emphasis</p></div>
+</div>
+  </body>
 </html>
