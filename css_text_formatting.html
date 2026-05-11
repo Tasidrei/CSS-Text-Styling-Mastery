@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+.boxed {
+  border: 10px solid gray;
+  padding: 8px;
+  
+}
+
+.div1 h1 {
+  text-align: center;
+  text-transform: uppercase;
+  color: #4CAF50;
+}
+
+.div1 p {
+  text-indent: 50px;
+  text-align: justify;
+  letter-spacing: 3px;
+}
+
+a {
+  text-decoration: none;
+  color: #008CBA;
+}
+
+.div2 h1 {
+  color:#4CAF50;
+}
+
+.div2 h2 {
+  color:#bb111a;
+}
+
+.div2 p {
+  color:#0509f7;
+}
+
+.div box {
+  border: 1px solid black;
+  padding: 10px;
+  width: 200px;
+  height: 100px;
+  text-align: justify;
+}
+
+ .div box p {
+  text-indent: 20px;
+  letter-spacing: 2px;
+}
+
+.div box span {
+  color: rgb(102, 91, 91);
+  font-weight: bold;
+}
+
+.square {
+  border: 1px solid gray;
+  padding: 8px;
+  width: 200px; /* ✅ makes it square */
+  height: 200px; /* ✅ makes it square */
+  margin-top: 10px; /* adds spacing from previous content */
+  text-align: center; /* centers the text horizontally */
+  display: flex; /* enables flexbox layout */
+}
+</style>
+</head>
+
+<body>
+
+<div>
+  <div class="boxed div1">
+  <h1>text formatting</h1>
+  <p>This text is styled with some of the text formatting properties. The heading uses the text-align, text-transform, and color properties.
+  The paragraph is indented, aligned, and the space between characters is specified. The underline is removed from this colored
+  <a target="_blank" href="tryit.asp?filename=trycss_text">"Try it Yourself"</a> link.</p>
+</div>
+<div>
+  <div class="div2">
+  <h1>Heading 1</h1>
+  <h2>Heading 2</h2>
+  <p>This is a paragraph with a different style.</p>
+</div>
+<div class="square">
+  <p>This is a box with justified text. 
+    The first line of the paragraph is indented, and there is extra space between the characters.Anyway, this is a learning curve for me, so testing is on the go and must be conducted for every code.<span>Important!</span> </p>
+</body>
+</html>
